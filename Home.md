@@ -5,4 +5,4 @@
 * Yuliya Batyshkina [JuliaB1228](https://github.com/JuliaB1228)
 * Tetiana Shrol [TSShrol](https://github.com/TSShrol)
 
-## about the project
+## About the project
